@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form 1</title>
+  </head>
+  <body>
+    <form>
+      <label for="name">Username:</label>
+      <input type="text" id="name" >
+      <br><br>
+      <label for="pass">Password:</label>
+      <input type="password" id="pass">
+      <br><br>
+      <label for="city">City of Employment:</label>
+      <input type="text" id="city">
+      <br><br>
+      <label for="sel">Web server:</label>
+      <select id="sel">
+        <option selected disabled>--Choose a server --</option>
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="Javascript">Javascript</option>
+      </select>
+
+      <br><br>
+
+      <label for="any">Please specify your role:</label>
+      <input type="radio" id="one" name="any">
+      <label for="one">Admin</label>
+      <input type="radio" id="two" name="any">
+      <label for="two">Engineer</label>
+      <input type="radio" id="three" name="any">
+      <label for="three">Manager</label>
+      <input type="radio" id="four" name="any">
+      <label for="four">Guest</label>
+
+      <br><br>
+
+      <label for="check">Single Sign-on to the following:</label>
+      <input type="checkbox" id="1" name="check">
+      <label for="1">Mail</label>
+      <input type="checkbox" id="2" name="check">
+      <label for="2">Payroll</label>
+      <input type="checkbox" id="3" name="check">
+      <label for="3">Self-service</label>
+
+      <br><br>
+
+      <button type="submit">Login</button>
+      <input type="reset">
+    </form>
+  </body>
+</html>
